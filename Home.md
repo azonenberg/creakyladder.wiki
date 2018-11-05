@@ -8,3 +8,4 @@ The goal of this project is to create a sane PLC designed based on modern princi
 * Screw terminal IO
 * A few integrated relays/SSRs
 * MAC addr EEPOM
+* Target $100 BOM including PCB in low volume
