@@ -2,7 +2,7 @@ Welcome to the creakyladder wiki!
 
 The goal of this project is to create a sane PLC designed based on modern principles without any of the nonsense that's infected past industrial designs.
 
-Host for INTEGRALSTICK module
+* Host for INTEGRALSTICK module
 * Approx 4 inch wide DIN rail module
 * 48V DC passive PoE input
 * Double-high 0.2" spaced screw terminals
