@@ -11,4 +11,4 @@ The goal of this project is to create a sane PLC designed based on modern princi
 * Target $100 BOM including PCB in low volume
 * Implement SSP21??
 
-Alternative idea - host for INTEGRALSTICK module, just some level shifters + PoE.
+Alternative idea - host for INTEGRALSTICK module, just some level shifters + PoE and a slow ADC.
